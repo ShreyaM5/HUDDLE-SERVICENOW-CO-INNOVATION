@@ -6,7 +6,7 @@ HUDDLE is a collaborative case and task management platform designed to streamli
 
 The platform aims to eliminate fragmented communication and improve transparency by bringing all stakeholders together around a shared case workflow.
 
-**Live Demo:** [HUDDLE Application]([https://servicenow-co-innovation.vercel.app/](https://huddle-servicenow-co-innovation.vercel.app)
+**Live Demo:** [HUDDLE Application]([https://servicenow-co-innovation.vercel.app/](https://huddle-servicenow-co-innovation.vercel.app])
 ---
 
 ## Problem Statement
