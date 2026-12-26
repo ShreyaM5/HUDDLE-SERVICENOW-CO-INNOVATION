@@ -1,9 +1,14 @@
+
+/** @type {import('tailwindcss').Config} */
 export default {
-  content: ['./index.html', './*.{js,jsx}'],
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
   theme: {
     extend: {
       fontFamily: {
-        sans: ['"IBM Plex Sans"', 'system-ui', 'sans-serif']
+        sans: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
       },
       colors: {
         brand: {
@@ -11,10 +16,10 @@ export default {
           100: '#dbe8fe',
           500: '#2563eb',
           600: '#1d4ed8',
-          700: '#1e40af'
-        }
-      }
-    }
+          700: '#1e40af',
+        },
+      },
+    },
   },
-  plugins: []
+  plugins: [],
 }
